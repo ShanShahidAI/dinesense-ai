@@ -1,5 +1,7 @@
 # DineSense AI — Smart Restaurant Experience Analyzer
 
+> **Version status (16 December 2026):** This branch contains the earlier implementation. The supplied V2.0 package has been audited and prepared separately; see [V2 migration audit](docs/V2_MIGRATION_AUDIT.md) for verified changes, results and pending upload requirements.
+
 **Course:** Artificial Intelligence  
 **Team:** Shan (72387), Muhammad Salman (72373), Shaheryar Khan (72775)  
 **University:** Riphah International University, Islamabad
