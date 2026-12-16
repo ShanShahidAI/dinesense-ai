@@ -1,0 +1,15 @@
+test_dataset (test_system.SystemTests.test_dataset) ... ok
+test_invalid (test_system.SystemTests.test_invalid) ... ok
+test_live_http (test_system.SystemTests.test_live_http) ... 127.0.0.1 - - [13/Dec/2026 15:40:26] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2026 15:40:26] "POST /api/analyze HTTP/1.1" 200 -
+ok
+test_no_leakage (test_system.SystemTests.test_no_leakage) ... ok
+test_no_save (test_system.SystemTests.test_no_save) ... ok
+test_prediction (test_system.SystemTests.test_prediction) ... ok
+test_routes (test_system.SystemTests.test_routes) ... ok
+test_save_export_clear (test_system.SystemTests.test_save_export_clear) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.757s
+
+OK

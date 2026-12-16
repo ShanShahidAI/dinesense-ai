@@ -1,0 +1,1 @@
+Source: user-supplied Kaggle SemEval 2014 Task 4 archive. Only restaurant XML included. License / redistribution rights not verified. For private educational use; check original terms before publishing. Training uses Restaurants_Train_v2.xml. Official Phase A and B lack gold sentiment. Legacy handwritten CSV is preserved but excluded from all modeling.

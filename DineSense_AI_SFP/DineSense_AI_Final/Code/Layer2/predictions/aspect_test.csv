@@ -1,0 +1,459 @@
+sentence_id,review,actual_aspects,predicted_aspects
+3121,But the staff was so horrible to us.,service,service
+1634,"The food is uniformly exceptional, with a very capable kitchen which will proudly whip up whatever you feel like eating, whether it's on the menu or not.",food,food
+296,"They did not have mayonnaise, forgot our toast, left out ingredients (ie cheese in an omelet), below hot temperatures and the bacon was so over cooked it crumbled on the plate when you touched it.",food,food | service
+3195,He has visited Thailand and is quite expert on the cuisine.,food,food
+565,"I asked for seltzer with lime, no ice.",food,service
+270,"From the incredible food, to the warm atmosphere, to the friendly service, this downtown neighborhood spot doesn't miss a beat.",food | service | ambience,service | ambience
+638,"Great food at REASONABLE prices, makes for an evening that can't be beat!",food | price,food | price
+3294,We usually go to the Chart House to celebrate a birthday or anniversary.,anecdotes/miscellaneous,anecdotes/miscellaneous
+673,At the end you're left with a mild broth with noodles that you can slurp out of a cup.,food,
+2177,so garantuan that you can't fit them in a toaster.,food,anecdotes/miscellaneous
+1823,I highly recommend the Sophia pizza.,anecdotes/miscellaneous,food
+2911,"Great food, good size menu, great service and an unpretensious setting.",food | service | ambience,food | service | price
+3074,Go here for a romantic dinner but not for an all out wow dining experience.,anecdotes/miscellaneous,anecdotes/miscellaneous
+3273,Not too crazy about their sake martini.,food,food
+3207,We always have a delicious meal and always leave feeling satisfied.,food,food | anecdotes/miscellaneous
+2972,First went here to enjoy their garden terrace.,ambience,anecdotes/miscellaneous
+2549,"Everyone I have spoken too there is super friendly, helpful, and willing to the extra mile for a customer.",service,service
+51,Heartland Brewery is by far one of the best places in NYC to make new friends and catch up with old ones.,anecdotes/miscellaneous,anecdotes/miscellaneous
+498,I was glad I did.,anecdotes/miscellaneous,
+473,I've never been treated so rudely.,service,anecdotes/miscellaneous
+2061,but overall i give it a 10,anecdotes/miscellaneous,anecdotes/miscellaneous
+856,"An oasis of refinement: Food, though somewhat uneven, often reaches the pinnacles of new American fine cuisine - chef's passion (and kitchen's precise execution) is most evident in the fish dishes and soups.",food,food
+439,Some baby pizzas get their wish.,food,food | anecdotes/miscellaneous
+570,I was there on sat.,anecdotes/miscellaneous,anecdotes/miscellaneous
+1549,Lahore is a great place to duck into late-night when you need some really tasty food on the cheap -- you'll likely have trouble finishing the amount of food you get for FOUR DOLLARS.,food | price,food | price
+2059,and yes Dal Bukhara is so dam good and so are all the kababs.,food,food
+2498,Tuk Tuk is one of those comfortable neighborhood joints where you know you will always have a good meal at a fair price.,food | price | ambience,anecdotes/miscellaneous
+3517,The food always tastes fresh and served promptly.,food | service,food | service
+2907,"service is friendly, and never had a problem walking in and getting a table.",service,service
+2675,Check it out,anecdotes/miscellaneous,anecdotes/miscellaneous
+1198,The fish is fresh but the variety of fish is nothing out of ordinary.,food,food
+3092,Try the tandoori salmon!,food,food
+2139,We will return many times for this oasis in mid-town.,anecdotes/miscellaneous,anecdotes/miscellaneous
+2454,I love the atmorphere @ peep!,ambience,
+268,This is one of my favorite restaurants and it is not to be missed.,anecdotes/miscellaneous,anecdotes/miscellaneous
+2521,"The environment is romantic, but the food is horrible, the service is pathetic, and gabriella lies about everything she could.",food | service | ambience,food | service | ambience
+3244,"So I've never actually been to M proper, but I've had it delivered a few times.",anecdotes/miscellaneous,anecdotes/miscellaneous
+3129,The hostess is rude to the point of being offensive.,service,service
+1554,"A narrow corridor leads to a tiny space where there are three tiny white tiled counters, a great deal of mess (stacks of bottles, cans) and a small counter holding 12-14 entrees.",ambience,price | ambience
+809,would have rather tried terrace in the sky or water club for that price,price | anecdotes/miscellaneous,price
+2098,Okay service.,service,service
+345,The service is awful.,service,service
+1720,Just ignore the trendy wannabes.,anecdotes/miscellaneous,
+1085,"Trust me, it will be great, and all of it will be devoured in no time.",food,anecdotes/miscellaneous
+2636,My girlfiends and I ate at O.G. again last night.,anecdotes/miscellaneous,anecdotes/miscellaneous
+2201,bottles of wine are cheap and good.,food | price,food | price
+865,You must have the crabmeat lasagna which is out of this world and the chocolate bread pudding for dessert.,food,food
+2138,"With so many poor experiences to be had in the theater district, is truly an excellent find!",anecdotes/miscellaneous,ambience
+763,"We were seated promptly as we had reservations, however after that the service was slow.",service,service
+3628,"However, it's not worth a special trip.",anecdotes/miscellaneous,anecdotes/miscellaneous
+987,Gigino's in Wagner Park is so enjoyable.,anecdotes/miscellaneous,anecdotes/miscellaneous
+3477,Joya used to be a cool spot with decent food and a colorful - if not relaxed - atmosphere.,food | ambience,food | ambience
+1104,"I had their eggs benedict for brunch, which were the worst in my entire life, I tried removing the hollondaise sauce completely that was how failed it was.",food,food
+1280,Always busy but fast moving.,ambience,service
+323,"The menu looked good, except for offering the Chilean Sea Bass, but the server does not offer up the specials that were written on the board outside.",food | service,food
+2417,"I will have to say, this Bengali Fast Food joint is clearly my favorite.",anecdotes/miscellaneous,anecdotes/miscellaneous
+2980,I'm not picky - but it was actually gross.,food,
+3146,"Based on the reviews for dinner, this is a place I would reconsider revisiting for that, but definitely not for Dim Sum again.",food,anecdotes/miscellaneous
+1492,"Even with John's and Joe's around the corner, this place will make a name for itself.",anecdotes/miscellaneous,anecdotes/miscellaneous
+2985,My girlfriend convinced me to go in the other night for a quick bite.,anecdotes/miscellaneous,anecdotes/miscellaneous
+2536,despite the untasteful previous review...,anecdotes/miscellaneous,
+1826,"Sure, everyone's got their favorite, but to know Sal, is to know New York.",anecdotes/miscellaneous,anecdotes/miscellaneous
+2212,If you want good authentic Thai this place is not the place to go.,food,food | ambience
+1138,The only thing I moderately enjoyed was their Grilled Chicken special with Edamame Puree.,food,food
+1461,This is as good as neighborhood restaurants come.,anecdotes/miscellaneous,anecdotes/miscellaneous
+3082,"If you were there when it first opened, give this restaurant a second chance.",anecdotes/miscellaneous,anecdotes/miscellaneous
+2434,This is an amazing place to try some roti rolls.,food,food | anecdotes/miscellaneous
+3042,"We have never had any problems with charging the meal or the tip, and the food was delivered quickly, but we live only a few minutes walk from them.",service,food | service
+225,Somewhat pricey but what the heck.,price,price
+1646,Highly recommended is the Spicy Fried Clam Rolls and Spider Rolls.,food,food
+2229,It's convenient.,anecdotes/miscellaneous,anecdotes/miscellaneous
+1269,Instead of wasting your time here: SUPPORT RESTAURANTS THAT CARE ABOUT FOOD.,anecdotes/miscellaneous,anecdotes/miscellaneous
+2062,just got back from lunch at Tamarind and it was excellent.,food,anecdotes/miscellaneous
+1542,As we were sitting eating the subpar food the manager proceeded to berate a couple of his employees for putting out the wrong containers for condiments and explained to them how expensive these containers were.,food | service,food | service
+504,"Decor is nice and minimalist, food simple yet very well presented and cooked, and the wine list matches the food very well.",food | ambience,food | ambience
+2392,"Spice is great Thai food, love the inexpensive appetizers.",food | price,food | price
+2479,We visited Bread Bar during January restaurant week and were so pleased with the menu selections and service.,food | service,service
+3664,Definitely not a restaurant to skip!,anecdotes/miscellaneous,anecdotes/miscellaneous
+1990,and there's no way out.,anecdotes/miscellaneous,anecdotes/miscellaneous
+3122,The hostess and the waitress were incredibly rude and did everything they could to rush us out.,service,service
+3669,"Please if your thinking about it go, and stay the wait you won't be disappointed.",anecdotes/miscellaneous,anecdotes/miscellaneous
+3694,black white shakes came out good also.,food,
+2452,"The seating was if they were trying to get the maximum amount of people into the restaurant, so be nice to your neighbor when you dine here.",ambience,service | ambience
+2709,The desserts are more appealing then stuffy overpriced French restaurants.,food,food
+2734,"The Italian food has flavor (that can be sort of surprising on the UES), and the service turns from a nightmare to attentive,they sort of remind me of the NY Yankees of the late 90's, no matter how bad it look, you knew that there was a rally just around the corner...",food | service,service
+2946,"Solid wine list, knowledgeable staff, friendly owners and an adventurous, ever-changing menu keep us coming back.",food | service,service
+1616,"We didn't even see a menu, as our waiter described both the specials and the main dishes.",service,food | service
+1103,"The dinner was ok, nothing I would have again.",food,
+229,Great people watching as others do the same to you.,ambience,ambience
+1684,Me and my girls will definitely go back.,anecdotes/miscellaneous,anecdotes/miscellaneous
+2347,Ive passed by the spot tons of times always wanting to go in.,anecdotes/miscellaneous,anecdotes/miscellaneous
+3191,Try green curry with vegetables.,food,food
+445,Much more reasonably priced too!,price,price
+2705,Big and gawky on the outside.,ambience,ambience
+1495,"Searching to get out from the cold, freezing weather, we went into what we thought was a deli.",anecdotes/miscellaneous,anecdotes/miscellaneous
+2523,"Well, their deliveries take for ever and the food is usually cold.",food | service,food
+2806,"As a Japanese native, I've lived in the Tristate area for over 8 years, but I was just so amazed at this place.",anecdotes/miscellaneous,anecdotes/miscellaneous
+3142,"To give you an idea of how good we thought it was, we ended up going to Ping's three weekends in a row!!!",anecdotes/miscellaneous,anecdotes/miscellaneous
+1769,Love YUKA.,anecdotes/miscellaneous,anecdotes/miscellaneous
+3631,This place has many different styles of pizza and they are all amazing.,food,
+461,Friendly staff that actually lets you enjoy your meal and the company you're with.,service,food | service
+2708,"The food is fresh, delicious, and reasonably priced.",food | price,food | price
+2105,"A few tips: skip the turnip cake, roast pork buns and egg custards.",food,food
+3113,"I was a little leary about Mary's at first - it's small, crowded and you usually have to wait on line - but I'm glad I finally tried it.",ambience | anecdotes/miscellaneous,anecdotes/miscellaneous
+2217,I would definitely recommend SEA if you like thai cuisine!,food,food | anecdotes/miscellaneous
+159,The food looked very appetizing and delicious since it came on a variety of fancy plates.,food,food
+1490,Both the fresh mozzerella slices and the Plain Cheese slice are phenomenal.,food,food
+1548,"The food is terrible and overall, I would have to say avoid at all costs.",food,food
+878,"So if you want a nice, enjoyable meal at Montparnasse, go early for the pre-theater prix-fixe.",food | price,food | price
+3414,I cannot imagine better Indian food in all of the city.,food,food
+2966,Get there before 7pm.,anecdotes/miscellaneous,anecdotes/miscellaneous
+2439,This is a wonderful place on all stand points especially value ofr money.,price,price | anecdotes/miscellaneous
+2460,OU MUST TRY THIS RESTAURANT.,anecdotes/miscellaneous,anecdotes/miscellaneous
+3020,"My goodness, everything from the fish to the rice to the seaweed was absolutely amazing.",food,food
+882,"While the ambiance and atmosphere were great, the food and service could have been a lot better.",food | service | ambience,food | service | ambience
+628,The server was really cool and served us our food and drinks with a smile.,service,food | service | ambience
+1925,"Very excited to hear that short-term Chef Jason Narone has moved on, he truly was a low point of their Sterling track record.",anecdotes/miscellaneous,service
+3144,I had to share my table with a loud group of kids and the service was rude an unattentive.,service | ambience,service | ambience
+618,"If you are the type of person who likes being scared and entertained, this is a great place to go and eat.",anecdotes/miscellaneous,
+1487,The sauce on the pizza is sooo good with garlic and fresh tomatoes and they don't skimp.,food,food
+590,Nicky the Nose at the bar is a treat.,service,
+499,"The Pastrami sandwich was like buttah and with pickles and an icy cold beer to wash it down, it was a pleasurable experience.",food,food
+1185,It's a great place to pick up a cheap lunch or dinner.,price,price | anecdotes/miscellaneous
+3292,Service is top notch.,service,service
+3551,BE CAREFUL before you request extra spice.,food,anecdotes/miscellaneous
+1609,Service was quick.,service,service
+1046,it's delicious!,food,food
+3440,"Even though its good seafood, the prices are too high.",food | price,food | price
+2986,"Upon entering, we were greeted by the owners, Steven and Frederick, who went out of their way to be more than gracious hosts.",service,service
+288,"If you live outside the neighborhood, don't bother!",anecdotes/miscellaneous,anecdotes/miscellaneous
+3418,"Meat dishes now adorn the selections, although there's still a large number of vegetarian-friendly choices.",food,food
+3358,I never had anything I didn't like here.,anecdotes/miscellaneous,
+2141,"Try the crunchy tuna, it is to die for.",food,food
+2017,Be careful of portions - they're HUGE.,food,anecdotes/miscellaneous
+1923,Less = More in their case.,anecdotes/miscellaneous,anecdotes/miscellaneous
+1159,"After dinner, take your date to the HUGE dance floor, probably one of the biggest you'll see in NY.",ambience,anecdotes/miscellaneous
+92,I absolutely Loved this place.,anecdotes/miscellaneous,anecdotes/miscellaneous
+548,I wish I lived there as I would eat at this place as often as possible!,anecdotes/miscellaneous,anecdotes/miscellaneous
+1439,They even have a section in the menu called American Chinese food!,food,food
+3687,Took my sister here before attending a show one evening.,anecdotes/miscellaneous,anecdotes/miscellaneous
+3405,I really loved the different and inovated touch that's the cheff gives to the food.,food,food
+3702,They came out over cooked and the cheese was almost non existant.,food,food | service
+1866,"I had the tuna tartare with sake, mushroom ravioli with pinot noir, and the chocolate sampler with a dessert wine for $49.",price,food
+3211,"After 2 tries by the waiter to take it away (we hadn't even looked at it yet, we had full beers yet to drink), the manager approached and told us they needed the table for people with reservations.",service,service
+779,Make reservations but expect to be delayed 15-20 minutes as the hosting staff was having difficulty seating guests who arrived with a reservation because they probably had a lot of walk ins being so close to Time Square.,service,service | ambience
+269,Your friends will thank you for introducing them to this gem!,anecdotes/miscellaneous,anecdotes/miscellaneous
+2444,The secret is the lunch menu which offers a complimentary appetizer with every entree ordered.,food,food
+2090,"I got the $10 10-piece dim sum combo, every bite of which was great.",food | price,food
+80,I lOVE THIS PLACE!,anecdotes/miscellaneous,anecdotes/miscellaneous
+2829,Definitely Highly NOT recommended.,anecdotes/miscellaneous,anecdotes/miscellaneous
+2466,I have walked by this place for eons and finally went thanks to a girls' night.,anecdotes/miscellaneous,anecdotes/miscellaneous
+1797,"It's a shame that a nice, convenient place like the Pink Pony can be so ruined by lousy service.",service | ambience,service | ambience
+309,"Friendly and informative staff, very attentive and prompt raw bar service.",service,service
+1679,"I went to Areo on a Sunday afternoon with four of my girlfriends, and spent three enjoyable hours there.",anecdotes/miscellaneous,anecdotes/miscellaneous
+2288,Beef noodle soup is good as well.,food,food
+2585,Delivery service is great too.,service,service
+438,They pray to their Food Gods to make them into a good pizza like VT's.,food,food
+2473,They are amazing!,anecdotes/miscellaneous,
+1183,The soup is pretty good too.,food,food
+1094,The food is amazing!!!!,food,food
+487,The pickles were great addition.,food,food
+1981,"Filled with suits, though, so you never really feel terribly comfortable.",ambience,ambience
+3587,"my wife and i have been going to nyc for years and wouldn't miss roxy,s food is expensive but it's new york!",price | anecdotes/miscellaneous,anecdotes/miscellaneous
+1671,Any if you have a reservation you'll wait for max 5 minutes - so have a drink at the bar.,service,service
+359,"However, looking at the table next to ours, we both sort of wished we had ordered pizza, which looked PERRRRRRRRRFECT.",food,food | service
+1239,I recommend ordering in on a weeknight.,anecdotes/miscellaneous,anecdotes/miscellaneous
+767,"If you live in new york city, you'll find better food at small restaurants outside of time square and spend half the amount.",food | price,food | price
+1861,So my husband made up an excuse so we can leave.,anecdotes/miscellaneous,anecdotes/miscellaneous
+475,Katz's deli is a great NY experience.,anecdotes/miscellaneous,anecdotes/miscellaneous
+2568,Check it out.,anecdotes/miscellaneous,anecdotes/miscellaneous
+2251,I was very impressed by this low-key upper eastsider and their authentically thai cuisine!!!,food | ambience,food
+550,"We have been to this place many times, and always have great food, wine, and service.",food | service,food | service | anecdotes/miscellaneous
+3243,"Hopefully next time, I will save room for dessert.",food,
+1279,Awsome Pizza especially the Margheritta slice.,food,food
+3011,"uni from maine vs california, sea vs freshwater eel) to get a good taste comparison.",anecdotes/miscellaneous,food
+3454,"We started with lox and mussels (the best ive ever had, ever) and had the cod and trout for dinner.",food,food
+3190,There is a lot of variety even for people who eat vegetarian like me.,food,
+3676,"The wine is always good, the tapas are always yummy, especially with the warm pita bread.",food,food
+1006,I've been to several places for Dim Sum and this has got to be the WORST.,food | anecdotes/miscellaneous,anecdotes/miscellaneous
+2401,I love this place.,anecdotes/miscellaneous,anecdotes/miscellaneous
+1621,Go to Volare for 1st class service and terrific food.,food | service,food | service
+1089,"The sandwiches are dry, tasteless and way overpriced.",food | price,food | price
+1532,Made my dining experience uncomfortable.,anecdotes/miscellaneous,anecdotes/miscellaneous
+1654,We come from New Jersey to eat at Kinoko.,anecdotes/miscellaneous,anecdotes/miscellaneous
+2924,"With the exception of our lemon salad that had so much pepper on it that our eyes started watering, the food here was decent, not great.",food,food
+2279,"Overall, I'm still impressed that the place even exists and the prices are quite decent but then again, its Chinatown.",price | anecdotes/miscellaneous,price
+3321,The only problem is that the manager is a complete incompetent.,service,service
+3060,"Worse of all, $60 was erroneously added to our $80 bill.",service,
+2278,The menu choices are similar but the taste lacked more flavor than it looked.,food,food
+2365,Someone else recommended the dessert - we also left that.,food,anecdotes/miscellaneous
+1564,People are always friendly.,service,service
+3665,"Chance is a small cozy restaurant, with a romantic feel to it, the decor is great.",ambience,ambience
+1576,This place must have cost the owners afortune to build.,anecdotes/miscellaneous,anecdotes/miscellaneous
+1191,Knowledge of the chef and the waitress are below average.,food | service,food | service
+1673,Decent wine selection too.,food,food
+2916,"Over price, and small portions .",food | price,food | price
+514,Stepped on my foot on the SECOND time he reached over me to adjust lighting.,service,service
+2645,"BUt their best dish is thh Thai spiced curry noodles with shrimp - a dish that would cost $23.95 is most places, but it is $16 here.",food | price,food
+2193,But the thai is definitely not great -- bland and indistinguished.,food,food
+3000,Perhaps the last reviewer (who stated she was treated with attitude) lives in a parallel universe because I have never had anything but a perfect experience at Yasuda.,anecdotes/miscellaneous,
+2005,Everything about this restaurant was special.,anecdotes/miscellaneous,anecdotes/miscellaneous
+3239,"Because we didn't have a reservation, we could only sit in the back garden, but it was great, secluded and perfect in nice weather.",ambience,ambience
+287,Best dish is nori-wrapped tuna.,food,food
+845,The dining room is quietly elegant with no music to shout over -- how refreshing!,ambience,ambience
+3661,We walked in on a Wednesday night and were seated promptly.,service,service | anecdotes/miscellaneous
+3682,"The wait staff is very freindly, they make it feel like you're eating in a freindly little european town.",service,service | ambience
+132,"They have it all -- great price, food, and service.",food | service | price,food | service | price
+880,"After hearing a lot of great things about the restaurant, and passing by it on a daily basis, we decided to try.",anecdotes/miscellaneous,ambience | anecdotes/miscellaneous
+1840,The location is perfect.,ambience,food
+558,There are a few Italian employees who may not speak the best English but for me that adds to the experience.,service,
+233,Service was good and food is wonderful.,food | service,food | service
+3276,She gets 10 for her excellent service and advice.,service,service
+2863,Please save yourself the frustration.,anecdotes/miscellaneous,anecdotes/miscellaneous
+211,Service and food is what any one would expect when spending that type of money.,food | service,food | service
+1147,"I seriously doubt I will ever dine at Jimmy's Bronx, or for that matter, Jimmy's Uptown, again.",anecdotes/miscellaneous,anecdotes/miscellaneous
+2792,A real dissapointment.,anecdotes/miscellaneous,
+218,"From the spectacular caviar to the hospitable waitstaff, I felt like royalty and enjoyed every second of it.",food | service,food | ambience
+91,I will be going back and heartily recommend it!,anecdotes/miscellaneous,anecdotes/miscellaneous
+811,The place was real empty but that was because this was the first Sunday they ever opened.,ambience,ambience | anecdotes/miscellaneous
+2334,Although be warned their dinner menu to sit and take out prices are different.,price,food | price
+1537,We had a most unpleasant experience at this restaurant.,anecdotes/miscellaneous,anecdotes/miscellaneous
+1117,"To finish off such a delightful dinner experience you must have dessert, especially the White Chocolate Bread Pudding with Gelato and hot chocolate.",food,food
+94,"Excellent atmosphere, delicious dishes good and friendly service.",food | service | ambience,food | service | ambience
+2422,"I like Mamoun's food as well, but side by side, Kati Rolls just produce tastier food hands down.",food,food
+1400,I love this place!,anecdotes/miscellaneous,anecdotes/miscellaneous
+1019,it is not consistent.,anecdotes/miscellaneous,
+2793,But that wasn't the icing on the cake: a tiramisu that resembled nothing I have ever had.,food,food
+869,The ambience is authentic and relaxing and we have always received attentive and prompt service.,service | ambience,service | ambience
+3706,Was there Friday night.,anecdotes/miscellaneous,anecdotes/miscellaneous
+315,"I didn't take a look at the rest menu, but the oysters were fantastic.",food,food
+1910,"The food is expensive, but worth every bite.",food | price,food | price
+2508,Love the Jazz bands on Fri and Sat.,ambience,ambience
+492,The servers give you some sample slices of your order while you wait (shortly I might add).,service,food | service
+3371,Even the pasta is delicious here (a rarity in New York pizza restaurants).,food,food
+3505,"When he's not making authentic Neapolitan pizza in the open brick oven or lightly frying zucchini blossoms, he's visiting the regulars (a growing legion) and checking on newcomers.",food | service,food
+3058,Go only if you are already in the neighborhood and don't want to bother going farther for a better place.,anecdotes/miscellaneous,anecdotes/miscellaneous
+3138,"Having discovered Ping's on the internet, we entered with qualms but were instantly put to ease by the fish tanks that greet you as u walk in.",ambience | anecdotes/miscellaneous,food
+715,We ordered some beef and noodle soup dishes from the Thai section of the menu but nothing we got was Thai.,food,food
+595,"If celebrities make you sweat, then your in for a ride, but if your like most around these parts then you'll just yawn and wonder whats with all the hype.",anecdotes/miscellaneous,food
+764,I ordered a Chicken Teriyaki dish and found that the chicken was extremely dry.,food,food
+1329,"We had reservations at 9pm, but was not seated until 10:15pm.",service | anecdotes/miscellaneous,service
+623,Its located in greenewich village.,anecdotes/miscellaneous,anecdotes/miscellaneous
+694,I had the duck breast special on my last visit and it was incredible.,food,food
+271,These innovators of french indian fusion do a great job of making dishes as interesting as possible while still being accessible.,food,food
+844,No gimmicks here -- the food speaks for itself in its freshness and preparation.,food,food
+3709,My wife had the fried shrimp which are huge and loved it.,food,food
+386,"Everything I had was good, and I'm a eater.",food,food
+3689,We could only get through an appetizer and cheese fondue.,food | anecdotes/miscellaneous,food
+2372,happy to be a regular at this place and would warmly recommend it to anyone.,anecdotes/miscellaneous,anecdotes/miscellaneous
+304,I have enjoyed everything I have ever gotten and the fish is so fresh and always prepared in a great way.,food | anecdotes/miscellaneous,food
+921,The place was nice and calm.,ambience,ambience
+1522,Go girls!!!,anecdotes/miscellaneous,anecdotes/miscellaneous
+3299,"For myself and family we would only go here to celebrate an occassion, I do prefer smaller, quiter restaurants.",ambience | anecdotes/miscellaneous,anecdotes/miscellaneous
+2148,They all know you.,service,service
+3052,"Once you step into Cosette, you're miraculously in a small, off-the-beaten path Parisian bistro.",ambience,
+2956,I've been several times and am totally smitten.,anecdotes/miscellaneous,anecdotes/miscellaneous
+658,I love the place.,anecdotes/miscellaneous,ambience
+1664,Service was slow had to wait to order and get food although not crowded.,service,service
+2163,Our first time in New York and we had to try a New York Bagel.,anecdotes/miscellaneous,
+2861,"While the staff at this little bistro is very friendly, I have never experienced more incompetency.",service,service
+876,"When we left at 8:00 PM, it was packed and noisy.",ambience | anecdotes/miscellaneous,anecdotes/miscellaneous
+1116,The zucchini and mashed potatoes are a blend of garlic and butter which simply melts in your mouth.,food,food
+2491,"Aside from the rushed service, we were very impressed with the food and the drinks.",food | service,food | service
+208,The specials are usually quite good too.,food,food
+2388,That's good and bad.,anecdotes/miscellaneous,food
+602,The best burger I have had in the Village.,food,food
+488,I would have gotten some cole slaw and a knish if my stomach had more space.,food,
+3026,"The blond wood decor is very soothing, the premium sake is excellent and the service is great.",food | service | ambience,food | service | ambience
+1953,Bring your appetites.,anecdotes/miscellaneous,anecdotes/miscellaneous
+1722,"The wait staff is pleasant, fun, and for the most part gorgeous (in the wonderful aesthetic beautification way, not in that she's-way-cuter-than-me-that-b@#$* way).",service,service
+1745,"Also, because it is so thin, it gets cold very quickly and its not that filling.",food,ambience
+3527,The food is nothing like its menu description.,food,food
+3106,"However, I do not understand the extraordinary hype about this restaurant.",anecdotes/miscellaneous,anecdotes/miscellaneous
+2871,"Leon is an East Village gem: casual but hip, with well prepared basic French bistro fare, good specials, a warm and lively atmosphere.",food | ambience,food | ambience
+1648,It is a small restuarant so go early and it will be nice and quiet- go late and it will be packed!,ambience,ambience | anecdotes/miscellaneous
+2643,"The crackling calamari salad, which is usually a cheap disaster at many restaurants, is crispy and lightly dressed.",food,food
+2381,"But WARNING: to all those that use this site be weary, be very weary of recommendations.",anecdotes/miscellaneous,anecdotes/miscellaneous
+1852,My biggest complaint was the un-tasty food although presented well.,food,food
+2416,"Ok, for all of us growing up in the Village of NYC, we have spoiled by a plethora of restaurants, most of which stay open very late.",anecdotes/miscellaneous,anecdotes/miscellaneous
+3622,I would highly recommend it.,anecdotes/miscellaneous,anecdotes/miscellaneous
+149,It's great to go for a quick lunch either alone or with a friend.,anecdotes/miscellaneous,anecdotes/miscellaneous
+1765,LLOOVVE THIS PLACE.,anecdotes/miscellaneous,anecdotes/miscellaneous
+258,I go and eat out at many different restaurants and this is one place you have go and try.,anecdotes/miscellaneous,anecdotes/miscellaneous
+1713,"Other than being a little crowded and a bit overpriced, the atmosphere is filled with energy (and the beautiful people of course) and the food was surprising good!",food | price | ambience,food | ambience
+1323,The music is the best among all the Indian restaurants I have visited.,ambience,
+3048,"They never brought us complimentary noodles, ignored repeated requests for sugar, and threw our dishes on the table.",service,service
+3588,people are rude bit again it's new york!,service,anecdotes/miscellaneous
+2063,we decided to eat in tea room which was small and cute.,ambience,ambience
+2691,What an amazing meal and experience!,food | anecdotes/miscellaneous,anecdotes/miscellaneous
+350,Unique apppetizers.,food,
+3684,"Also, the sandwiches (nearing $7) didn't come with anything like chips or a side.",price,
+2037,"This place has good potential, but needs a significant amount of work before we can justify spending that much money on indian food you can get everywhere else.",food | price | anecdotes/miscellaneous,food
+905,"Orsay, is a very pleasnt throw back to traditional French food, and French service as well.",food | service,food | service
+2799,and you can't beat the prices.,price,price
+1783,Arigato Gozimas Yuka!,anecdotes/miscellaneous,anecdotes/miscellaneous
+365,"(food was delivered by a busboy, not waiter) We got no cheese offered for the pasta, our water and wine glasses remained EMPTY our entire meal, when we would have easily spent another $20 on wine.",service,food | service
+261,I would defiantly come back here again as one of my top choices.,anecdotes/miscellaneous,anecdotes/miscellaneous
+2240,The service was fast and friendly and the food was very tasty and they had the best hot sauce to add to your meals.,food | service,food | service
+741,The tuna and wasabe potatoes are excellent.,food,food
+800,My fiance took me to Scopa last week for my birthday and I couldn't believe the food.,food | anecdotes/miscellaneous,anecdotes/miscellaneous
+896,Ummm...the beer was cold.,food,food
+2411,"However, their popularity has yet to slow down, and I still find myself drawn to their ambiance and delectable reputation.",ambience | anecdotes/miscellaneous,food | ambience
+1739,Always great service!,service,service
+891,The food itself was just ok - nothing spectacular - but the service was awful.,food | service,food | service
+1545,...and that's saying a lot.,anecdotes/miscellaneous,
+103,"Going to Ballato's is like coming home and eating in my own kitchen, an absolute delight!",anecdotes/miscellaneous,anecdotes/miscellaneous
+962,Everyone that has ever come here with me has become a convert and returned regularly with their own friends.,anecdotes/miscellaneous,
+1871,I think the restaurant was too loud (when full) to be romantic.,ambience,ambience
+2631,"I have had so many dinners here and it's always been perfect - on a date with my husband, with my mom, with girlfriends and larger groups.",anecdotes/miscellaneous,anecdotes/miscellaneous
+1167,As soon as I wake up on a saturday or sunday it is the first thing on my mind is when and how I will be getting to fried dumpling.,anecdotes/miscellaneous,anecdotes/miscellaneous
+1530,I've overheard comments from him to his employees that should not have been delivered in the dining area and I've been sitting there while he lectured another customer.,service | anecdotes/miscellaneous,anecdotes/miscellaneous
+2238,I recently tried Suan and I thought that it was great.,anecdotes/miscellaneous,anecdotes/miscellaneous
+1433,It is run by the same Sichuan chef who started the chain in Chinatown.,anecdotes/miscellaneous,
+2196,Get the feeling they settled into a groove a while ago.,anecdotes/miscellaneous,food
+1200,"If the omakase is to showcase technique and variety, serving almost 40% of items BBQ-ed and a spicy tuna roll wrapped with not-so-fresh nori seems to be a rather limp performance.",food,food
+2914,"I don't get it, what's so special about Prune ?",anecdotes/miscellaneous,anecdotes/miscellaneous
+1318,"It cannot be the ambience, because the place is very cramped and some guests have to sit in an aisle.",ambience,ambience
+3480,Get it together.,anecdotes/miscellaneous,anecdotes/miscellaneous
+733,"In such a crappy part of town to find a good value for lunch, this place is great.",anecdotes/miscellaneous,anecdotes/miscellaneous
+1305,"In fact, while leaving the place we saw two people looking at the menu, and I couldn't help telling them that the food was horrible.",food | anecdotes/miscellaneous,food
+1438,"If you want Americanized Chinese food with your usual watery, generic white sauce, this is your place.",food | anecdotes/miscellaneous,food
+2418,"The bread is the soft paratha bread (unlike the plain bread they use in Calcutta), and the stuffing is tandoori styled and very flavorful.",food,food
+2555,"Service is friendly, prices are good - delivery time was a little slow, but for the way this pizza tastes, I'm willing to overlook it.",food | service | price,service | price
+2688,The food can get pricey but the prixe fixe tasting menu is the greatest food for a good price and they cater the food to any food allergies or food you don't like.,food | price,food | price
+1570,"The food however, is what one might expect.",food,food
+3606,The pizza was really good.,food,food
+3543,"Food is average, and I would say even the chain restaurant Baluchi's tastes better.",food,food
+2648,The food is tasty and portion sizes are appropriate.,food,food
+1888,My boyfriend and I were in NY for a few days and Pastis was a place that came recommended.,anecdotes/miscellaneous,anecdotes/miscellaneous
+589,"It's true, you feel like your in a scene from Goodfellas.",ambience,ambience
+110,"If anyones has doubt of not knowing enough about wines,please check their wine list.",food,food
+2826,For Park avenue I expected so much more.,anecdotes/miscellaneous,anecdotes/miscellaneous
+3401,"Small servings for main entree, i had salmon (wasnt impressed) girlfriend had chicken, it was good.",food,food
+35,So rude.,anecdotes/miscellaneous,service | anecdotes/miscellaneous
+3688,"It is far more popular as a bar than as a restaurant, with only a few tables and the waiter being the bartender, but we greatly enjoyed the unobtrusive atmosphere.",ambience,service | ambience
+3268,The ambience is very calm and quiet.,ambience,ambience
+1100,"Both times I was extremely dissappointed by the service, which was boarderline rude.",service,service
+3585,I had a huge pastrami sandwich on a roll.,food,food
+713,"Besides, when you have bad service, that's less money you have to tip.",service,service
+601,We went to eat at the Jekyll and Hyde restaurant on Friday night and really enjoyed the fun atmosphere and good food.,food | ambience | anecdotes/miscellaneous,ambience | anecdotes/miscellaneous
+2525,"Unless you are eating in the Pizzeria side of this place, and are not in a rush, this place is a bad idea.",anecdotes/miscellaneous,ambience
+1190,You have to increase the service a lot.,service,service
+501,It will be on my to do list the next visit to NYC.,anecdotes/miscellaneous,anecdotes/miscellaneous
+308,"After a seafood craving, i checked citysearch and chose to go to Fish based on a previous review and the citysearch info.",anecdotes/miscellaneous,food
+1157,Right off the major deegan you get ladies from all over the city.,ambience,
+2176,always fresh and delicious.,food,food
+61,"This is the perfect spot for meeting friends, having lunch, dinner, pre-theatre or after-theatre drinks!",ambience | anecdotes/miscellaneous,anecdotes/miscellaneous
+2550,Once they ran out of Gnochi and made it for me from scratch!,anecdotes/miscellaneous,
+903,"When I arrived at Orsay I was thrown back, in a veyr good sense.",anecdotes/miscellaneous,anecdotes/miscellaneous
+1598,Would definitely go back again.,anecdotes/miscellaneous,anecdotes/miscellaneous
+2879,"The service is friendly, if not the most prompt in the world, the food is great, and the prices, while not cheap, won't put your wallet out of commission.",food | service | price,food | service | price
+2287,Best drumsticks over rice and sour spicy soup in town!,food,food
+1271,"The red curry is weak and tasteless, the pad thai is stuck together and lumpy, the rice is often overcooked, and the seafood is pretty sketchy.",food,food
+1631,The wine list is extensive and can easily hike up an otherwise reasonably priced meal.,food | price,food | price
+3524,We always get a sampling of appetizers and share.,anecdotes/miscellaneous,
+600,"It is nearly impossible to get a table, so if you ever have the chance to go here for dinner, DO NOT pass it up.",anecdotes/miscellaneous,anecdotes/miscellaneous
+424,Their pad penang is delicious and everything else is fantastic.,food,food
+1232,big and soft as well as good lunch food.,food,food
+1028,What generous portions!,food,
+2167,The workers there also absolutely load the bagel with cream cheese (gets a little messy).,food,food
+795,I was wrong.,anecdotes/miscellaneous,
+2828,I just do not understand what the fuss is all about.,anecdotes/miscellaneous,anecdotes/miscellaneous
+635,"We liked it so much, that we will always make it a point to dine here when we visit New York.",anecdotes/miscellaneous,anecdotes/miscellaneous
+2080,We even had a visit from the Manager who wanted to make sure we were enjoying ourselves.,service | anecdotes/miscellaneous,service | anecdotes/miscellaneous
+1931,Truly the mark of an attentive waiter.,service,service
+2161,The lox is always fresh too.,food,food
+1011,We actually left hungry and went across the street to Wo Hop at 15 Mott street for some good chinese food.,food | anecdotes/miscellaneous,food | anecdotes/miscellaneous
+919,i went to utsav about a yr ago with my family.,anecdotes/miscellaneous,anecdotes/miscellaneous
+2572,Salads were fantastic.,food,
+2909,skip dessert.,food,
+2656,We spent $200 in this place and left hungry and very disappointed.,price | anecdotes/miscellaneous,anecdotes/miscellaneous
+3172,I complete the total bagel experience by having it lightly toasted.,anecdotes/miscellaneous,food
+1460,"The decor is nice, but more casual than fine dining.",ambience,ambience
+607,My friends and I came across this place while walking in the village.,anecdotes/miscellaneous,anecdotes/miscellaneous
+1625,The only thing the waiters don't do for you is wipe your chin when you leave.,service,service
+2009,I'm saving up for my next visit.,anecdotes/miscellaneous,anecdotes/miscellaneous
+1311,Amma is nothing special.,anecdotes/miscellaneous,
+1771,"believe us, we've been eating sushi for over 15 yrs.",anecdotes/miscellaneous,
+3642,"The food is outstanding and the service is quick, friendly and very professional.",food | service,food | service
+593,"Been there, done that, and New York, it's not that big a deal.",anecdotes/miscellaneous,anecdotes/miscellaneous
+1970,The steak was excellent and one of the best I have had (I tasted the butter intitally but in no way did it overwhelm the flavor of the meat).,food,food
+2038,The food was boring and expensive.,food | price,food | price
+328,"Went on a 3 day oyster binge, with Fish bringing up the closing, and I am so glad this was the place it O trip ended, because it was so great!",anecdotes/miscellaneous,anecdotes/miscellaneous
+3019,My husband and I have been there a couple of times and each time we sat at the sushi bar (chef Yoshi) and ordered everything ala carte.,anecdotes/miscellaneous,anecdotes/miscellaneous
+195,"If the weather is nice, try to snag an outside table.",ambience,ambience
+2065,I definitely will go back.,anecdotes/miscellaneous,anecdotes/miscellaneous
+87,"Having hunted around for a quiet, romantic, yet not hideously expensive restaurant I stumbled across reviews for La Lanterna and gave it a shot.",anecdotes/miscellaneous,ambience
+2093,I won't go back unless someone else is footing the bill.,price,
+1517,"For some reason the place was empty when we got in and remained so for the entire evening, I don't understand why but we had a blast and will definately go back the next time we are in the area.",anecdotes/miscellaneous,anecdotes/miscellaneous
+185,"Also, specify if you like your food spicy- its rather bland if you don't.",food,food
+1710,"Our waiter was fine, the place looks nice in that not-trying-too-hard way, but at those prices, a little more should be expected of your food.",food | service | price | ambience,food | ambience
+2610,Coming from Boston this place is like Emma's Pizza in Kendall Square in Cambridge (although they have more funky toppings!),anecdotes/miscellaneous,anecdotes/miscellaneous
+3245,"Even upon delivery, their juicy pork buns are quite good . .",food,food
+414,"Average to good Thai food, but terrible delivery.",food | service,food
+164,The entire place and the treatment we received felt as a conveyor belt.,service | ambience,ambience
+1756,The price very reasonable.,price,price
+1993,"Take a good sense of humor,an American express card with no limit, walk out with a lollipop,gift bag in hand and enough marketing materials for alain to to take the show on the road",price,
+1742,I live a block away and go to Patsy's frequently.,anecdotes/miscellaneous,anecdotes/miscellaneous
+679,I plan on eating here more often.,anecdotes/miscellaneous,anecdotes/miscellaneous
+644,"The well mannered, pleasant staff that Tony has in his employ.",service,service
+2007,The flavors robust and subtle.,food,food
+2701,"Service here was great, food was fantastic.",food | service,food | service
+906,Since my first dinner I have had the chance to have brunch at Orsay 3x.,anecdotes/miscellaneous,anecdotes/miscellaneous
+2252,"They do cater to American palates, but if you like it hot let them know and they are more than willing to oblige!",food | service,service
+1349,"great for a romantic evening, or a fun evening with friends...",ambience,ambience | anecdotes/miscellaneous
+1748,Great pizza and fantastic service.,food | service,food | service
+213,The tastes makes your mouth water for more.,food,food
+464,"The ambiance is minimal the food is not phenomenal, but some dishes are quite good, such as the eggplant parmesan, veal in carozza chicken saltimbocca.",food | ambience,food
+2779,"My host asked for appetizers for the group and the waiter gave us not only what we ordered, but some other items that were not ordered.",service,food | service
+862,The decor is very simple but comfortable.,ambience,ambience
+1920,I've been frequenting The Tasting Room since it first arrived in the East Village and I've never been disappointed.,anecdotes/miscellaneous,anecdotes/miscellaneous
+3638,"We figured we never had Argentinian Pizza before so we grabbed our lunch there, sharing a large Pelligrino, a pizza of two of their specials, one was goat cheese the other blue cheese, and both were excellent.",food,food
+1245,"It was raining, and we figured why not?",anecdotes/miscellaneous,anecdotes/miscellaneous
+1818,Service- friendly and attentive.,service,service
+441,"Yeah, sometimes the service can be slow.",service,service
+1165,But trust me it is so worth it.,anecdotes/miscellaneous,price
+411,"They kindly brought us more to see if it was better, but it was not!",food,service
+2256,There's something smooth about sipping sake upper east side style.,anecdotes/miscellaneous,
+665,I would recommend putting your name down and then getting a drink at a local bar first though because of the wait time.,anecdotes/miscellaneous,service
+3162,"Overall, the best bagel in town.",food,food
+1289,Everything a NY pizza joint should be.,anecdotes/miscellaneous,food | anecdotes/miscellaneous
+888,No one asked what was wrong as we left with nothing touched on our plates.,service,service
+2275,"This place is a literal hole-in-the-wall that is buried within Doyers, right off of Pell St (barber's alley) in Chinatown.",ambience,ambience
+3254,I have eaten there 3-4 times and the food was always good.,food,food
+3506,"For years, I thought Tuscan cuisine was the best, but Salvatore converted me to the hearty Neapolitan fare on my first visit.",food,anecdotes/miscellaneous
+60,Loved it!,anecdotes/miscellaneous,anecdotes/miscellaneous
+463,We were pleasantly surprised.,anecdotes/miscellaneous,anecdotes/miscellaneous
+2931,"The food is definitely good, but I left a bit disappointed.",food | anecdotes/miscellaneous,food
+3071,Cozy romantic atomosphere with only around 15 tables at most.,ambience,ambience
+1885,The food was very well prepared.,food,food
+1358,Really tasty spring rolls and noodles for a good price though.,food | price,food | price
+2712,I have been about 4 times and have always had a great meal.,food,anecdotes/miscellaneous
+41,Horrible food and Horrible service.,food | service,food | service
+1485,Bleecker St Pizza is the best!,anecdotes/miscellaneous,food
+2390,We saw them heating up at least one frozen item though I'm not sure which dim sum dish it was.,food,food
+3467,No you're going to go back because the food was good.,food | anecdotes/miscellaneous,food
+943,Very good wine choices.,food,food
+2516,"This is the only Thai place I go too in NYC, it's wonderful, and live relaxed Jazz on certain nights.",ambience,anecdotes/miscellaneous
+774,I went to Ruby Foos for my birthday and enjoyed our experience there.,anecdotes/miscellaneous,anecdotes/miscellaneous
+2782,All in all the food was above average and I would return to see how they operate with four or less dinners.,food,food
+2467,"Great wine, great food.",food,food
+783,I've always been seated propmtly.,service,anecdotes/miscellaneous
+2243,"Its location is good and the fact that Hutner College is near and their prices are very reasonable, makes students go back to Suan again and again.",price | ambience,food | price
+1466,"strike up a conversation with the attorney next to you, or with the local union worker on the other side.",anecdotes/miscellaneous,ambience
+950,We were then shooed inside.,service,
+3511,"A gentleman, maybe the manager, came to our table, and without so much as a smile or greeting asked for our order.",service,service
+1605,I've had pizza both times and the caprese salad appetizer.,anecdotes/miscellaneous,food
+1430,"If you like the food and the value you get from some of Chinatown restaurants, this is not the place for you.",anecdotes/miscellaneous,food | price
+810,My family and I ate here last night for our annual Christmas dinner with the family members who would rather spend the holidays with friends out-of-town.,anecdotes/miscellaneous,anecdotes/miscellaneous
+2169,I grew up on these bagels.,anecdotes/miscellaneous,anecdotes/miscellaneous
+2535,A one women show!,anecdotes/miscellaneous,anecdotes/miscellaneous
+568,"To my right, the hostess stood over a busboy and hissed rapido, rapido as he tried to clear and re-set a table for six.",service,service
+944,I went here in the afternoon with a friend.,anecdotes/miscellaneous,anecdotes/miscellaneous
+2739,I'm partial to the Gnocchi.,food,food | ambience
+279,I guess the way my friends and I described it was The French Colonies.,anecdotes/miscellaneous,anecdotes/miscellaneous
+2937,they were able to squeeze me in at 6 after i called the night before my anniversary for a friday night reservation and told me they'd treat us well for the occasion.,anecdotes/miscellaneous,service
+333,Boy was I wrong!,anecdotes/miscellaneous,
+2834,Ahhh...,anecdotes/miscellaneous,anecdotes/miscellaneous

@@ -1,0 +1,7 @@
+{
+  "test_sentences": 458,
+  "micro_precision": 0.5645756457564576,
+  "micro_recall": 0.5454545454545454,
+  "micro_f1": 0.5548504079782411,
+  "exact_match": 0.425764192139738
+}

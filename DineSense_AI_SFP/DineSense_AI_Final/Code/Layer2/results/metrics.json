@@ -1,0 +1,111 @@
+{
+  "dataset": {
+    "sentences": 3041,
+    "labeled_aspects": 3713,
+    "official_unlabeled_sentences": 800,
+    "aspect_counts": {
+      "food": 1232,
+      "anecdotes/miscellaneous": 1132,
+      "service": 597,
+      "ambience": 431,
+      "price": 321
+    },
+    "sentiment_counts": {
+      "positive": 2179,
+      "negative": 839,
+      "neutral": 500,
+      "conflict": 195
+    },
+    "split_sentences": {
+      "train": 2127,
+      "validation": 456,
+      "test": 458
+    },
+    "split_aspects": {
+      "train": 2588,
+      "validation": 563,
+      "test": 562
+    },
+    "source": "SemEval 2014 Task 4, uploaded Kaggle archive; official test sentiment labels absent"
+  },
+  "sentiment": {
+    "validation": {
+      "Logistic Regression": {
+        "accuracy": 0.6820603907637656,
+        "precision_macro": 0.5763101091658636,
+        "recall_macro": 0.5444387078417064,
+        "f1_macro": 0.5347175015529534
+      },
+      "Multinomial Naive Bayes": {
+        "accuracy": 0.6767317939609236,
+        "precision_macro": 0.5666266823586215,
+        "recall_macro": 0.3276816323158894,
+        "f1_macro": 0.3318345563353637
+      },
+      "Linear SVM": {
+        "accuracy": 0.7069271758436945,
+        "precision_macro": 0.6322903127886175,
+        "recall_macro": 0.5436731008402975,
+        "f1_macro": 0.5627369367679697
+      }
+    },
+    "best_model": "Linear SVM",
+    "test": {
+      "accuracy": 0.6654804270462633,
+      "precision_macro": 0.5295549506204102,
+      "recall_macro": 0.48606106030323215,
+      "f1_macro": 0.4892714011384088
+    },
+    "test_confusion": [
+      [
+        266,
+        23,
+        25,
+        2
+      ],
+      [
+        45,
+        63,
+        20,
+        5
+      ],
+      [
+        29,
+        6,
+        42,
+        0
+      ],
+      [
+        19,
+        13,
+        1,
+        3
+      ]
+    ]
+  },
+  "aspect": {
+    "validation": {
+      "Logistic Regression": {
+        "f1_macro": 0.7590958607269858,
+        "f1_micro": 0.7803992740471869,
+        "exact_match": 0.6271929824561403
+      },
+      "Multinomial Naive Bayes": {
+        "f1_macro": 0.42397227390083964,
+        "f1_micro": 0.58698224852071,
+        "exact_match": 0.4057017543859649
+      },
+      "Linear SVM": {
+        "f1_macro": 0.764547803617571,
+        "f1_micro": 0.788159111933395,
+        "exact_match": 0.6206140350877193
+      }
+    },
+    "best_model": "Linear SVM",
+    "test": {
+      "f1_macro": 0.7900271448738068,
+      "f1_micro": 0.8018691588785046,
+      "exact_match": 0.6528384279475983
+    }
+  }
+}
