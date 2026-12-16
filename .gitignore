@@ -1,12 +1,22 @@
-# Python and local development
-.venv/
-venv/
+# Python / Jupyter
 __pycache__/
 *.py[cod]
-.pytest_cache/
 .ipynb_checkpoints/
+.pytest_cache/
+.venv/
+venv/
 .env
 .env.*
 !.env.example
+kaggle.json
+# Local review history
+/Layer2/database/*.sqlite3*
+/Layer2/database/*.db*
+# Dataset redistribution rights unverified; existing tracked source files remain
+/Layer2/dataset/*.xml
+/Layer2/dataset/*.csv
+/Layer2/predictions/*.csv
+/Layer2/results/*_sentences.csv
+# OS files
 .DS_Store
 Thumbs.db
